@@ -1,3 +1,6 @@
+*{
+    box-sizing: border-box;
+}
 html{
     background-color: rgb(14, 14, 14);
 }
@@ -8,63 +11,127 @@ body{
     color:#f8f4ec;
     margin: 0;
 }
-main{
-    background-color: #141414;
-    width: 90%;
-    margin: auto;
-    max-width: 1100px;
-    padding: 24px;
+button {
+    font-family: 'Bebas Neue', sans-serif;
+    text-transform: uppercase;
 }
-header{
-    padding: 12px;
-    border-bottom: 1px solid #F8F4EC;
-}
-header h1{
-    margin-top: 2px;
-}
-.gladanh{
-    text-align: center;
-}
-h{
+h1, h2, h3{
+    text-transform: uppercase;
     font-family: 'Bebas Neue', sans-serif;
 }
-.glavna-nav{
+main{
+    background-color: transparent;
+    width: 100%;
+    margin: auto;
+}
+header{
+    padding: 30px;
     display: flex;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 .glavna-nav a{
     padding: 12px;
     margin: 12px;
     text-decoration: none;
-    border: 1px solid #F8F4EC;
     color:#F8F4EC;
+    z-index: 1000;
+}
+.glavna-nav a:hover{
+    border: 1px solid #F8F4EC;
+    outline-offset: 5px;
 }
 .glavna-nav button{
     height: 25px;
     justify-content: center;
+    background-color: transparent;
+    border-color: transparent;
+    font-size: 30px;
+    color:#F8F4EC;
+    z-index: 1000;
 }
-.burgerslika{
-    margin: auto;
-    max-width: 300px;
-    width: auto;
+.active{
+    color:white;
+    text-decoration: underline;
+}
+.hero {
+    position: relative;
+    min-height: 90vh;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("images/burger.jpg");
 
+    background-size: cover;
+    background-position: center;
+    clip-path: inset(0 0 0 0 round 0 0 50% 50%);
 }
-.gladan{
-    display: flex;
-}
-.gladan2{
+.hero-section{
+    padding-top: 60px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap:20px;
+    align-items: center;
+    font-size:30px;
+    gap:30px;
 }
 .dugmad{
     display: flex;
-    justify-content: center;
-    gap:20px;
+    gap: 50px;
 }
 .dugmad button{
-    font-size: 30px;
-    background-color: #141414;
     color:#F8F4EC;
-    padding: 5px;
+    font-size:50px;
+    border-radius:9px;
+}
+.dugmad button:hover{
+    outline-offset: 20px;
+}
+.menidugme{
+    background-color: transparent;
+    border-color: #F8F4EC; 
+}
+.porucidugme{
+    background-color: #b85900;
+    border-color: #b85900;
+}
+.hrana{
+    clip-path: circle(20%);
+    position: absolute;
+    left: 1;
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.zastomi{
+    margin-top: 200px;
+    text-align: center;
+    margin-bottom: 150px;
+    font-size: 30px;
+}
+.kartice{
+    display: flex;
+    justify-content:space-between;
+    gap:30px;
+}
+.kartice :nth-child(odd){
+    transform: translateY(-60%);
+}
+.kartica{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 300px;
+    height: 300px;
+    margin: 70px;
+    border-radius: 50%;
+    background-color: #b85900;
+    text-align: center;
+    padding: 10px;
 }
